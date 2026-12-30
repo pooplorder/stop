@@ -1,0 +1,728 @@
+//-------------------------- 8/16/2023 -- 16:47:58 -----
+MBExtender Init:
+   Initializing memory interface
+      SSE detected
+   Loading plugins\FrameRateUnlock.dll
+   Loading plugins\MBFUBAR.dll
+
+MBExtender: Initializing Plugins, Stage 1:
+   Initializing plugins\FrameRateUnlock.dll
+   Initializing plugins\MBFUBAR.dll
+   WARNING: plugins\MBFUBAR.dll does not have a preEngineInit() function!
+
+Processor Init:
+   Intel (unknown, Pentium Pro/II/III family), 3340 Mhz
+   FPU detected
+   MMX detected
+   SSE detected
+ 
+Math Init:
+   Installing Standard C extensions
+   Installing Assembly extensions
+   Installing FPU extensions
+   Installing MMX extensions
+   Installing SSE extensions
+ 
+Input Init:
+   keyboard0 input device created.
+   mouse0 input device created.
+   DirectInput enabled.
+
+MBExtender: Initializing Plugins, Stage 2:
+   Initializing plugins\FrameRateUnlock.dll
+FrameRateUnlock: Using high-performance timer
+FrameRateUnlock: Timer frequency = 10000000
+   Initializing plugins\MBFUBAR.dll
+   WARNING: plugins\MBFUBAR.dll does not have a postEngineInit() function!
+
+--------- Loading MODS ---------
+Loading compiled script common/main.cs.
+Loading compiled script marble/main.cs.
+Loading compiled script marble/client/defaults.cs.
+Loading compiled script marble/server/defaults.cs.
+Compiling marble/client/prefs.cs...
+Loading compiled script marble/client/prefs.cs.
+Compiling marble/server/prefs.cs...
+Loading compiled script marble/server/prefs.cs.
+
+--------- Parsing Arguments ---------
+
+--------- Initializing MOD: Common ---------
+Loading compiled script common/client/canvas.cs.
+Loading compiled script common/client/audio.cs.
+
+--------- Initializing MOD: FPS ---------
+Loading compiled script marble/client/init.cs.
+Loading compiled script marble/server/init.cs.
+Loading compiled script marble/data/init.cs.
+
+--------- Initializing FPS: Server ---------
+Loading compiled script common/server/audio.cs.
+Loading compiled script common/server/server.cs.
+Loading compiled script common/server/message.cs.
+Loading compiled script common/server/commands.cs.
+Loading compiled script common/server/missionInfo.cs.
+Loading compiled script common/server/missionLoad.cs.
+Loading compiled script common/server/missionDownload.cs.
+Loading compiled script common/server/clientConnection.cs.
+Loading compiled script common/server/kickban.cs.
+Loading compiled script marble/server/scripts/commands.cs.
+Loading compiled script marble/server/scripts/centerPrint.cs.
+Loading compiled script marble/server/scripts/game.cs.
+
+--------- Initializing FPS: Client ---------
+Loading compiled script common/client/message.cs.
+Loading compiled script common/client/mission.cs.
+Loading compiled script common/client/missionDownload.cs.
+Loading compiled script common/client/actionMap.cs.
+Loading compiled script common/editor/editor.cs.
+Video Init:
+   Accelerated OpenGL display device detected.
+   Accelerated D3D device detected.
+   Voodoo 2 display device not detected.
+
+Activating the OpenGL display device...
+Activating the OpenGL display device...
+Setting screen mode to 1920x1080x32 (fs)...
+Changing the display settings to 1920x1080x32...
+Creating a new full-screen window...
+Acquiring a new device context...
+Pixel format set:
+  32 color bits, 24 depth bits, 8 stencil bits
+Creating a new rendering context...
+Making the new rendering context current...
+OpenGL driver information:
+  Vendor: NVIDIA Corporation
+  Renderer: NVIDIA GeForce GTX 750 Ti/PCIe/SSE2
+  Version: 4.6.0 NVIDIA 531.79
+OpenGL Init: Enabled Extensions
+  ARB_multitexture (Max Texture Units: 4)
+  EXT_compiled_vertex_array
+  NV_vertex_array_range
+  EXT_texture_env_combine
+  EXT_packed_pixels
+  EXT_fog_coord
+  ARB_texture_compression
+  EXT_texture_compression_s3tc
+  (ARB|EXT)_texture_env_add
+  EXT_texture_filter_anisotropic (Max anisotropy: 16.000000)
+  WGL_EXT_swap_control
+OpenGL Init: Disabled Extensions
+  EXT_paletted_texture
+  3DFX_texture_compression_FXT1
+  NPatch tessellation
+
+Loading compiled script common/ui/defaultProfiles.cs.
+Loading compiled script common/ui/GuiEditorGui.gui.
+Loading compiled script common/ui/ConsoleDlg.gui.
+Loading compiled script common/ui/InspectDlg.gui.
+Loading compiled script common/ui/InspectAddFieldDlg.gui.
+Loading compiled script common/ui/LoadFileDlg.gui.
+Loading compiled script common/ui/SaveFileDlg.gui.
+Loading compiled script common/ui/MessageBoxOkDlg.gui.
+Loading compiled script common/ui/MessageBoxYesNoDlg.gui.
+Loading compiled script common/ui/MessageBoxOKCancelDlg.gui.
+Loading compiled script common/ui/MessagePopupDlg.gui.
+Loading compiled script common/ui/MessageBoxTextDlg.gui.
+Loading compiled script common/ui/MessageBoxCrcDlg.gui.
+Loading compiled script common/ui/HelpDlg.gui.
+Loading compiled script common/client/metrics.cs.
+Loading compiled script common/ui/FrameOverlayGui.gui.
+Loading compiled script common/client/messageBox.cs.
+Loading compiled script common/client/screenshot.cs.
+Loading compiled script common/client/cursor.cs.
+Loading compiled script common/client/help.cs.
+
+OpenAL Driver Init:
+OpenAL
+   Vendor: Creative Labs Inc.
+   Version: OpenAL 1.0
+   Renderer: Software
+   Extensions: EAX 2.0, EAX 3.0, EAX Unified, and EAX-AC3
+
+Loading compiled script marble/client/scripts/audioProfiles.cs.
+Loading compiled script marble/client/ui/defaultGameProfiles.cs.
+Loading compiled script marble/client/ui/PlayGui.gui.
+Missing file: marble/client/ui/ignitionGui.gui!
+Loading compiled script marble/client/ui/ignitionStatusGui.gui.
+Loading compiled script marble/client/ui/SplashScreenGui.gui.
+Loading compiled script marble/client/ui/playMissionGui.gui.
+Loading compiled script marble/client/ui/mainMenuGui.gui.
+Loading compiled script marble/client/ui/endGameGui.gui.
+Loading compiled script marble/client/ui/loadingGui.gui.
+Loading compiled script marble/client/ui/optionsDlg.gui.
+Loading compiled script marble/client/ui/remapDlg.gui.
+Loading compiled script marble/client/ui/EnterNameDlg.gui.
+Loading compiled script marble/client/ui/ManualGui.gui.
+Loading compiled script marble/client/ui/ExitGameDlg.gui.
+Loading compiled script marble/client/ui/MiniShotGui.gui.
+Loading compiled script marble/client/ui/profileGui.gui.
+Loading compiled script marble/client/ui/CreditsGui.gui.
+Loading compiled script marble/client/ui/ChatGui.gui.
+Loading compiled script marble/client/ui/LBLoginGui.gui.
+Loading compiled script marble/client/ui/LBTermsDlg.gui.
+Loading compiled script marble/client/ui/marbleSelectorGui.gui.
+Loading compiled script marble/client/ui/SelectGameModeGui.gui.
+Loading compiled script marble/client/ui/playExplorationGui.gui.
+Loading compiled script marble/client/scripts/manual.cs.
+Loading compiled script marble/client/scripts/missionDownload.cs.
+Loading compiled script marble/client/scripts/serverConnection.cs.
+Loading compiled script marble/client/scripts/loadingGui.cs.
+Loading compiled script marble/client/scripts/optionsDlg.cs.
+Loading compiled script marble/client/scripts/chatHud.cs.
+Loading compiled script marble/client/scripts/messageHud.cs.
+Loading compiled script marble/client/scripts/playGui.cs.
+Loading compiled script marble/client/scripts/centerPrint.cs.
+Loading compiled script marble/client/scripts/game.cs.
+Loading compiled script marble/client/scripts/demo.cs.
+Loading compiled script marble/client/scripts/profile.cs.
+Loading compiled script marble/client/scripts/credits.cs.
+Loading compiled script marble/client/scripts/crc.cs.
+Loading compiled script marble/client/scripts/tcp.cs.
+Loading compiled script marble/client/scripts/math64.cs.
+Loading compiled script marble/client/scripts/arrayObject.cs.
+Loading compiled script marble/client/scripts/support.cs.
+Loading compiled script marble/client/scripts/socket.cs.
+Loading compiled script marble/client/scripts/handler.cs.
+Loading compiled script marble/client/scripts/castbars.cs.
+Loading compiled script marble/client/scripts/experience.cs.
+Loading compiled script marble/client/scripts/exploration.cs.
+Loading compiled script marble/client/scripts/default.bind.cs.
+Loading compiled script marble/client/config.cs.
+Engine initialized...
+MBF::SERVER: Sending Request to server...
+MBF::SERVER: Request Sent.
+MBF::SERVER: Sending Request to server...
+MBF::SERVER: Request Sent.
+MBF::SERVER: Unable to connect to Bonus XP Server!
+MBF::SERVER: Latest Game Version is: 60000
+MBF::SERVER: Unable to connect to Bonus XP Server!
+MBF::SERVER: Bonus XP set to: 1
+MBF::SERVER: Unable to connect to Message of the Day server.
+marble/client/ui/ChatGui.gui (1123): Unable to find object: 'LBUserListArray' attempting to call function 'getEntryByVariable'
+marble/client/ui/ChatGui.gui (1063): Unable to find object: 'LBUserListArray' attempting to call function 'getSize'
+marble/client/ui/ChatGui.gui (1114): Unable to find object: 'LBNetwork' attempting to call function 'setMode'
+MBF::CLIENT: Exporting client prefs
+MBF::CLIENT: Exporting server prefs
+Loading compiled script marble/server/scripts/audioProfiles.cs.
+Loading compiled script marble/server/scripts/camera.cs.
+Loading compiled script marble/server/scripts/markers.cs.
+... Shape with old version.
+Loading compiled script marble/server/scripts/triggers.cs.
+Loading compiled script marble/server/scripts/particles.cs.
+Loading compiled script marble/server/scripts/inventory.cs.
+Loading compiled script marble/server/scripts/shapeBase.cs.
+Loading compiled script marble/server/scripts/staticShape.cs.
+Loading compiled script marble/server/scripts/item.cs.
+Loading compiled script marble/server/scripts/auras.cs.
+Loading compiled script marble/server/scripts/skills.cs.
+Loading compiled script marble/server/scripts/marble.cs.
+MBF::Aura: Mapping Default Emitter to Player Marble...
+Loading compiled script marble/server/scripts/gems.cs.
+Loading compiled script marble/server/scripts/powerUps.cs.
+Warning: shape marble/data/shapes/items/superspeed.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/items/timetravel.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/buttons.cs.
+Loading compiled script marble/server/scripts/hazards.cs.
+Warning: shape marble/data/shapes/hazards/trapdoor.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/pads.cs.
+Warning: shape marble/data/shapes/pads/startarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/endarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/bumpers.cs.
+Warning: shape marble/data/shapes/bumpers/pball_tri.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/signs.cs.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/finishlinesign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/fireworks.cs.
+Loading compiled script marble/server/scripts/checkpoint.cs.
+Warning: shape marble/data/shapes/pads/checkpoint.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/pathedInteriors.cs.
+*** LOADING MISSION: marble/data/missions/tutorial/Friction.mis
+*** Stage 1 load
+*** Stage 2 load
+Executing marble/data/missions/tutorial/Friction.mis.
+*** Mission loaded
+Connect request from: IPX:746F2073:6F6674656E20:28537
+Connection established 2244
+CADD: 2245 local
+*** Sending mission load to client: marble/data/missions/tutorial/Friction.mis
+Mapping string: ServerMessage to index: 0
+Mapping string: MsgConnectionError to index: 1
+Mapping string: MsgLoadInfo to index: 2
+Mapping string: MsgLoadInfoDone to index: 3
+Mapping string: MsgClientJoin to index: 4
+Mapping string: MissionStartPhase1 to index: 5
+*** New Mission: marble/data/missions/tutorial/Friction.mis
+*** Phase 1: Download Datablocks & Targets
+Mapping string: MissionStartPhase1Ack to index: 0
+Warning: shape marble/data/shapes/items/superspeed.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/items/timetravel.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/hazards/trapdoor.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/startarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/endarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/bumpers/pball_tri.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/finishlinesign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/checkpoint.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Mapping string: MissionStartPhase2 to index: 6
+*** Phase 2: Download Ghost Objects
+Mapping string: MissionStartPhase2Ack to index: 1
+Ghost Always objects received.
+Mapping string: MissionStartPhase3 to index: 7
+*** Phase 3: Mission Lighting
+Mapping string: MissionStartPhase3Ack to index: 2
+State Start
+Mapping string: MissionStart to index: 8
+Mapping string: GameStart to index: 9
+*** Initial Control Object
+Activating DirectInput...
+keyboard0 input device acquired.
+mouse0 input device acquired.
+Mapping string: Guest to index: 10
+Mapping string: fadedblue to index: 11
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Start
+State Ready
+State set
+State go
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+keyboard0 input device unacquired.
+keyboard0 input device acquired.
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+MBF::CLIENT: Exporting client prefs
+MBF::CLIENT: Exporting server prefs
+marble/client/ui/ChatGui.gui (1123): Unable to find object: 'LBUserListArray' attempting to call function 'getEntryByVariable'
+marble/client/ui/ChatGui.gui (1063): Unable to find object: 'LBUserListArray' attempting to call function 'getSize'
+marble/client/ui/ChatGui.gui (1114): Unable to find object: 'LBNetwork' attempting to call function 'setMode'
+CDROP: 2245 IPX:746F2073:6F6674656E20:28537
+MBF::CLIENT: Exporting client prefs
+MBF::CLIENT: Exporting server prefs
+Loading compiled script marble/server/scripts/audioProfiles.cs.
+Loading compiled script marble/server/scripts/camera.cs.
+Loading compiled script marble/server/scripts/markers.cs.
+... Shape with old version.
+Loading compiled script marble/server/scripts/triggers.cs.
+Loading compiled script marble/server/scripts/particles.cs.
+Loading compiled script marble/server/scripts/inventory.cs.
+Loading compiled script marble/server/scripts/shapeBase.cs.
+Loading compiled script marble/server/scripts/staticShape.cs.
+Loading compiled script marble/server/scripts/item.cs.
+Loading compiled script marble/server/scripts/auras.cs.
+Loading compiled script marble/server/scripts/skills.cs.
+Loading compiled script marble/server/scripts/marble.cs.
+MBF::Aura: Mapping Default Emitter to Player Marble...
+Loading compiled script marble/server/scripts/gems.cs.
+Loading compiled script marble/server/scripts/powerUps.cs.
+Warning: shape marble/data/shapes/items/superspeed.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/items/timetravel.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/buttons.cs.
+Loading compiled script marble/server/scripts/hazards.cs.
+Warning: shape marble/data/shapes/hazards/trapdoor.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/pads.cs.
+Warning: shape marble/data/shapes/pads/startarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/endarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/bumpers.cs.
+Warning: shape marble/data/shapes/bumpers/pball_tri.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/signs.cs.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/finishlinesign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/fireworks.cs.
+Loading compiled script marble/server/scripts/checkpoint.cs.
+Warning: shape marble/data/shapes/pads/checkpoint.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/pathedInteriors.cs.
+*** LOADING MISSION: marble/data/missions/tutorial/Friction.mis
+*** Stage 1 load
+*** Stage 2 load
+Executing marble/data/missions/tutorial/Friction.mis.
+*** Mission loaded
+Connect request from: IPX:2AE296BD:4A0B6D3FA0A2:16061
+Connection established 2400
+CADD: 2401 local
+*** Sending mission load to client: marble/data/missions/tutorial/Friction.mis
+Mapping string: ServerMessage to index: 0
+Mapping string: MsgConnectionError to index: 1
+Mapping string: MsgLoadInfo to index: 2
+Mapping string: MsgLoadInfoDone to index: 3
+Mapping string: MsgClientJoin to index: 4
+Mapping string: MissionStartPhase1 to index: 5
+*** New Mission: marble/data/missions/tutorial/Friction.mis
+*** Phase 1: Download Datablocks & Targets
+Mapping string: MissionStartPhase1Ack to index: 0
+Warning: shape marble/data/shapes/items/superspeed.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/items/timetravel.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/hazards/trapdoor.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/startarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/endarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/bumpers/pball_tri.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/finishlinesign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/checkpoint.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Mapping string: MissionStartPhase2 to index: 6
+*** Phase 2: Download Ghost Objects
+Mapping string: MissionStartPhase2Ack to index: 1
+Ghost Always objects received.
+Mapping string: MissionStartPhase3 to index: 7
+*** Phase 3: Mission Lighting
+Mapping string: MissionStartPhase3Ack to index: 2
+State Start
+Mapping string: MissionStart to index: 8
+Mapping string: GameStart to index: 9
+*** Initial Control Object
+Mapping string: Guest to index: 10
+Mapping string: fadedblue to index: 11
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+TOKEN FOUND ON : Learning: Frictions : SUBMITTING TO SERVER ...
+Mapping string: GetTokenState to index: 12
+Token State: 1
+Mapping string: TokenCheck to index: 3
+Mapping string: MsgItemPickup to index: 13
+Mapping string: You already found this Token to index: 14
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State End
+Mapping string: MsgRaceOver to index: 15
+Mapping string: Congratulations! You've finished! to index: 16
+MBF::SKILL: Granting Bonus XP for Expert Level Skill Bonus.
+MBF::SKILL: Granting Bonus XP for No-Gem Level.
+MBF::XP: Bonus: 50 TypeMultiplier: 1 drMultiplier: 1 xpTimeBonus: 7051 SkillXP: 0 grantedXP: 7101
+marble/client/scripts/experience.cs (260): Unable to find object: 'LBNetwork' attempting to call function 'levelup'
+MBF::LEVEL: You have reached level 8!
+Mapping string: GameEnd to index: 17
+MBF::CLIENT: Exporting client prefs
+MBF::CLIENT: Exporting server prefs
+marble/client/ui/ChatGui.gui (1123): Unable to find object: 'LBUserListArray' attempting to call function 'getEntryByVariable'
+marble/client/ui/ChatGui.gui (1063): Unable to find object: 'LBUserListArray' attempting to call function 'getSize'
+marble/client/ui/ChatGui.gui (1114): Unable to find object: 'LBNetwork' attempting to call function 'setMode'
+CDROP: 2401 IPX:2AE296BD:4A0B6D3FA0A2:16061
+DISCONNECTING FROM THE LEADERBOARDS...
+marble/client/ui/ChatGui.gui (1123): Unable to find object: 'LBUserListArray' attempting to call function 'getEntryByVariable'
+marble/client/ui/ChatGui.gui (1063): Unable to find object: 'LBUserListArray' attempting to call function 'getSize'
+marble/client/ui/ChatGui.gui (1114): Unable to find object: 'LBNetwork' attempting to call function 'setMode'
+keyboard0 input device unacquired.
+mouse0 input device unacquired.
+DirectInput deactivated.
+Shutting down the OpenGL display device...
+Making the GL rendering context not current...
+Deleting the GL rendering context...
+Releasing the device context...
+Restoring the desktop display settings (1920x1080x32)...
+Activating the OpenGL display device...
+Destroying the window...
+Setting screen mode to 1920x1080x32 (fs)...
+Changing the display settings to 1920x1080x32...
+Creating a new full-screen window...
+Acquiring a new device context...
+Pixel format set:
+  32 color bits, 24 depth bits, 8 stencil bits
+Creating a new rendering context...
+Making the new rendering context current...
+OpenGL driver information:
+  Vendor: NVIDIA Corporation
+  Renderer: NVIDIA GeForce GTX 750 Ti/PCIe/SSE2
+  Version: 4.6.0 NVIDIA 531.79
+OpenGL Init: Enabled Extensions
+  ARB_multitexture (Max Texture Units: 4)
+  EXT_compiled_vertex_array
+  NV_vertex_array_range
+  EXT_texture_env_combine
+  EXT_packed_pixels
+  EXT_fog_coord
+  ARB_texture_compression
+  EXT_texture_compression_s3tc
+  (ARB|EXT)_texture_env_add
+  EXT_texture_filter_anisotropic (Max anisotropy: 16.000000)
+  WGL_EXT_swap_control
+OpenGL Init: Disabled Extensions
+  EXT_paletted_texture
+  3DFX_texture_compression_FXT1
+  NPatch tessellation
+
+   keyboard0 input device created.
+   mouse0 input device created.
+Activating DirectInput...
+keyboard0 input device acquired.
+mouse0 input device acquired.
+MBF::CLIENT: Exporting client prefs
+MBF::CLIENT: Exporting server prefs
+Loading compiled script marble/server/scripts/audioProfiles.cs.
+Loading compiled script marble/server/scripts/camera.cs.
+Loading compiled script marble/server/scripts/markers.cs.
+... Shape with old version.
+Loading compiled script marble/server/scripts/triggers.cs.
+Loading compiled script marble/server/scripts/particles.cs.
+Loading compiled script marble/server/scripts/inventory.cs.
+Loading compiled script marble/server/scripts/shapeBase.cs.
+Loading compiled script marble/server/scripts/staticShape.cs.
+Loading compiled script marble/server/scripts/item.cs.
+Loading compiled script marble/server/scripts/auras.cs.
+Loading compiled script marble/server/scripts/skills.cs.
+Loading compiled script marble/server/scripts/marble.cs.
+MBF::Aura: Mapping Default Emitter to Player Marble...
+Loading compiled script marble/server/scripts/gems.cs.
+Loading compiled script marble/server/scripts/powerUps.cs.
+Warning: shape marble/data/shapes/items/superspeed.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/items/timetravel.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/buttons.cs.
+Loading compiled script marble/server/scripts/hazards.cs.
+Warning: shape marble/data/shapes/hazards/trapdoor.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/pads.cs.
+Warning: shape marble/data/shapes/pads/startarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/endarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/bumpers.cs.
+Warning: shape marble/data/shapes/bumpers/pball_tri.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/signs.cs.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/finishlinesign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/fireworks.cs.
+Loading compiled script marble/server/scripts/checkpoint.cs.
+Warning: shape marble/data/shapes/pads/checkpoint.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Loading compiled script marble/server/scripts/pathedInteriors.cs.
+*** LOADING MISSION: marble/data/missions/tutorial/Friction.mis
+*** Stage 1 load
+*** Stage 2 load
+Executing marble/data/missions/tutorial/Friction.mis.
+*** Mission loaded
+Connect request from: IPX:04003000:510058000400:8
+Connection established 2989
+CADD: 2990 local
+*** Sending mission load to client: marble/data/missions/tutorial/Friction.mis
+Mapping string: ServerMessage to index: 0
+Mapping string: MsgConnectionError to index: 1
+Mapping string: MsgLoadInfo to index: 2
+Mapping string: MsgLoadInfoDone to index: 3
+Mapping string: MsgClientJoin to index: 4
+Mapping string: MissionStartPhase1 to index: 5
+*** New Mission: marble/data/missions/tutorial/Friction.mis
+*** Phase 1: Download Datablocks & Targets
+Mapping string: MissionStartPhase1Ack to index: 0
+Warning: shape marble/data/shapes/items/superspeed.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/items/timetravel.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/hazards/trapdoor.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/startarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/endarea.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/bumpers/pball_tri.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/plainsign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/signs/finishlinesign.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Warning: shape marble/data/shapes/pads/checkpoint.dts collision detail 0 (Collision-1) bounds exceed that of shape.
+Mapping string: MissionStartPhase2 to index: 6
+*** Phase 2: Download Ghost Objects
+Mapping string: MissionStartPhase2Ack to index: 1
+Ghost Always objects received.
+Mapping string: MissionStartPhase3 to index: 7
+*** Phase 3: Mission Lighting
+Mapping string: MissionStartPhase3Ack to index: 2
+State Start
+Mapping string: MissionStart to index: 8
+Mapping string: GameStart to index: 9
+*** Initial Control Object
+Mapping string: Guest to index: 10
+Mapping string: fadedblue to index: 11
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+State Start
+State Ready
+State set
+State go
+State Play
+MBF::CLIENT: Exporting client prefs
+MBF::CLIENT: Exporting server prefs
+marble/client/ui/ChatGui.gui (1123): Unable to find object: 'LBUserListArray' attempting to call function 'getEntryByVariable'
+marble/client/ui/ChatGui.gui (1063): Unable to find object: 'LBUserListArray' attempting to call function 'getSize'
+marble/client/ui/ChatGui.gui (1114): Unable to find object: 'LBNetwork' attempting to call function 'setMode'
+CDROP: 2990 IPX:04003000:510058000400:8
+DISCONNECTING FROM THE LEADERBOARDS...
+Exporting client prefs
+Exporting server prefs
+MBExtender: Unloading Plugins:
+   Unloading plugins\FrameRateUnlock.dll
+   Unloading plugins\MBFUBAR.dll
+   WARNING: plugins\MBFUBAR.dll does not have a engineShutdown() function!
+Shutting down the OpenGL display device...
+Making the GL rendering context not current...
+Deleting the GL rendering context...
+Releasing the device context...
+Restoring the desktop display settings (1920x1080x32)...
+keyboard0 input device unacquired.
+mouse0 input device unacquired.
